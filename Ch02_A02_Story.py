@@ -1,0 +1,21 @@
+print("Welcome to my mad lib!")
+college_name = input("Please enter your college's name: ")
+adjective = input("Please enter an adjective: ")
+body_part = input("Please enter a body part: ")
+object = input("Please enter an object: ")
+drug_name = input("Please enter the name of an illicit drug: ")
+action = input("Please enter a present-tense action: ")
+adjective = input("Please enter an adjective: ")
+body_part2 = input ("Please enter another body part: ")
+place_on_campus = input("Please enter a place on campus: ")
+animal = input("Please enter an animal: ")
+curse_word = input("Please enter your favorite curse word: ")
+number = input("Please enter a number: ")
+kitchen_appliance = input("Please enter a kitchen appliance: ")
+a_Kardashian = input("please enter the name of a Kardashian: ")
+
+print("It was the one night everybody dreads: the night before finals week at ", college_name,". The library was full of" , adjective, "students all glued to their books and " , body_part, "deep in energy drink cans and empty coffee cups. One desperate student even had the guts to sneak in a(n) " , object,". As expected, I couldn't find a decent place to sit so I had to sit next to the dude who smelled like ", drug_name,". I began to ", action, adjective, ".")
+
+print("Finally at around 5 a.m. Monday morning, I started wandering back to my dorm room, but my", body_part, " was so exhausted that I decided to crash at ", place_on_campus, ". I was awoken 5 hours later by a not so friendly ", animal, "who was gnawing on my notes.")
+
+print("'",curse_word, "'I'm late for my first final!' I yelled. I ran to class as fast as I could, but when I got there and saw no one in class, I realized that my first final was actually a week ago and it was not Monday at all. In fact, it was Friday and not only did I miss all of my finals, but I've been going to the wrong school for ", number, "years and am actually a(n)" , kitchen_appliance, "'Oh well,' I sighed. 'At least I'll always be smarter than ", a_Kardashian)
